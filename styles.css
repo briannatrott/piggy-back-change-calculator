@@ -1,0 +1,173 @@
+:root {
+  --soft-blush: #ffe5ec;
+  --pastel-pink: #ffc2d1;
+  --cherry-blossom: #ffb3c6;
+  --cotton-candy: #ff8fab;
+  --petal-rouge: #fb6f92;
+  --text-dark: #333333;
+}
+body {
+    background-color: var(--soft-blush);
+    color: var(--text-dark);
+    font-family: 'Fredoka', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+button, input {
+    font-family: inherit;
+}
+label, .money-row span {
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+header h2 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--petal-rouge);
+}
+.register {
+    display: flex;
+    gap: 20px;
+}
+.piggy-bank, .calculator {
+    background-color: var(--pastel-pink);
+    border: 2px solid var(--petal-rouge);
+    border-radius: 16px;
+    padding: 20px;
+    flex: 1;
+}
+.calculator {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+}
+.calculator input {
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid var(--pastel-pink);
+    border-radius: 8px;
+    background-color: var(--soft-blush);
+}
+.calculator input:focus {
+    outline: none;
+    border-color: var(--cotton-candy);
+}
+.money-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background-color: var(--pastel-pink);
+  border: 2px solid var(--petal-rouge);
+  border-radius: 16px;
+  padding: 15px;
+  margin-bottom: 25px;
+}
+.money img {
+    width: 100%;
+    max-width: 80px;
+}
+.coins img {
+    max-width: 50px;
+}
+
+.money {
+    border: none;
+    padding: 10px;
+    flex: 1;
+    text-align: center;
+
+}
+.money p {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+.money p[id] {
+    display: none;
+}
+header {
+    text-align: center;
+    background-color: var(--pastel-pink);
+    border: 2px solid var(--petal-rouge);
+    border-radius: 16px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+.change h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+.change {
+    padding-top: 20px;
+}
+#dollars-output {
+    display: none;
+}
+.calculator button {
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: var(--petal-rouge);
+    color: var(--text-dark);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.calculator button:hover {
+    background-color: var(--cotton-candy);
+}
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+.buttons button {
+    flex: 1;
+}
+#error-message {
+    color: #b00020;
+    font-weight: 600;
+    margin: 0;
+}
+.total {
+    font-weight: 600;
+    font-size: 1.4rem;
+    text-align: center;
+}
+.piggy-bank img {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin: 0 auto;
+}
+.shake {
+    animation: shake 0.5s;
+}
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(-8deg); }
+  50% { transform: rotate(8deg); }
+  75% { transform: rotate(-8deg); }
+  100% { transform: rotate(0deg); }   
+}
+.bounce {
+    animation: bounce 0.6s;
+}
+.spin {
+    animation: spin 0.8s;
+}
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    40% { transform: translateY(-20px); }
+    70% { transform: translateY(0); }
+    85% { transform: translateY(-8px); }
+    100% { transform: translateY(0); }
+}
+@keyframes spin {
+    from { transform: rotateY(0deg); }
+    to { transform: rotateY(360deg); }
+}
+@media (max-width: 700px) {
+    .register { flex-direction: column; }
+    .money-row { flex-wrap: wrap; }
+}
